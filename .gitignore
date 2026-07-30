@@ -1,0 +1,19 @@
+# Python
+patient_backend/.venv/
+patient_backend/__pycache__/
+patient_backend/**/*.pyc
+
+# Node
+patient-frontend/node_modules/
+patient-frontend/dist/
+
+# VS Code
+.vscode/
+
+# Environment
+.env
+.env.*
+
+# OS
+Thumbs.db
+.DS_Store
